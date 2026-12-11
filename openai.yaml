@@ -1,0 +1,4 @@
+interface:
+  display_name: "圣诞心意礼物策划"
+  short_description: "根据每个人的兴趣、关系和预算，策划专属圣诞礼物与祝福"
+  default_prompt: "使用 $plan-christmas-gifts，为这份名单中的每个人设计专属圣诞礼物与祝福。"
